@@ -1,6 +1,3 @@
-# whatsapp-integration-odoo11
-WhatsApp Cloud API integration for Odoo 11 with template management, category support, message sending, logs, and Meta sync.
-
 # WhatsApp Integration for Odoo 11
 
 WhatsApp Cloud API integration for **Odoo 11**, enabling businesses to send WhatsApp template messages directly from Odoo using Meta’s official WhatsApp Cloud API.
